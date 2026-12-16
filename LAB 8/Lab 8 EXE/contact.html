@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | FutureTech Solutions</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/custom.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm" style="background-color: var(--ft-primary) !important;">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-logo" href="index.html">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect width="28" height="28" rx="6" fill="#0284c7" />
+          <path d="M7 19L13 9L17 15L21 10" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span>FutureTech <span class="text-info fw-normal">Solutions</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="py-5 bg-dark text-white" style="background-color: var(--ft-secondary) !important;">
+    <div class="container">
+      <span class="badge rounded-pill hero-badge px-3 py-2 mb-2">Get in Touch</span>
+      <h1 class="fw-bold display-6">Start a Conversation With Our Team</h1>
+      <p class="text-light opacity-75 lead mb-0 col-lg-8">
+        Tell us about your current systems, goals, or upcoming project and we will respond within one business day.
+      </p>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-7">
+          <div id="formAlertContainer" class="mb-3"></div>
+
+          <div class="card feature-card p-4 p-md-5 bg-white">
+            <h2 class="h4 fw-bold mb-4">Customer Inquiry Form</h2>
+            <form id="inquiryForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label fw-semibold">Full Name *</label>
+                  <input type="text" class="form-control" id="fullName" placeholder="Aina Rahman" required />
+                  <div class="invalid-feedback">Please enter your full name.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="emailAddress" class="form-label fw-semibold">Work Email *</label>
+                  <input type="email" class="form-control" id="emailAddress" placeholder="name@company.com" required />
+                  <div class="invalid-feedback">Please provide a valid email address.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="companyName" class="form-label fw-semibold">Company / Organization</label>
+                  <input type="text" class="form-control" id="companyName" placeholder="Optional" />
+                </div>
+
+                <div class="col-md-6">
+                  <label for="serviceTopic" class="form-label fw-semibold">Service Area *</label>
+                  <select class="form-select" id="serviceTopic" required>
+                    <option value="" selected disabled>Choose a service...</option>
+                    <option value="Cloud Migration & Optimization">Cloud Migration &amp; Optimization</option>
+                    <option value="Cybersecurity & Access Hardening">Cybersecurity &amp; Access Hardening</option>
+                    <option value="Systems Integration & Automation">Systems Integration &amp; Automation</option>
+                    <option value="General IT Advisory">General IT Advisory</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a service topic.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="inquiryMessage" class="form-label fw-semibold">Project Details *</label>
+                  <textarea class="form-control" id="inquiryMessage" rows="4" placeholder="Share your goals, timeline, or current challenges..." required></textarea>
+                  <div class="invalid-feedback">Please enter a brief message about your inquiry.</div>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="consentCheck" required />
+                    <label class="form-check-label small text-secondary" for="consentCheck">
+                      I agree to have FutureTech Solutions respond to my inquiry. *
+                    </label>
+                    <div class="invalid-feedback">You must agree before submitting.</div>
+                  </div>
+                </div>
+
+                <div class="col-12 pt-2">
+                  <button type="submit" class="btn btn-accent btn-lg px-4">Send Inquiry</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="p-4 rounded-3 section-surface border mb-4">
+            <h2 class="h5 fw-bold mb-3">Direct Contact Info</h2>
+            <p class="small text-secondary mb-2"><strong>Email:</strong> hello@futuretechsolutions.example</p>
+            <p class="small text-secondary mb-2"><strong>Phone:</strong> +60 9-600 1234</p>
+            <p class="small text-secondary mb-0"><strong>Hours:</strong> Mon – Fri, 9:00 AM – 5:30 PM</p>
+          </div>
+
+          <div class="p-4 rounded-3 border">
+            <h3 class="h6 fw-bold mb-2">What Happens Next?</h3>
+            <p class="small text-secondary mb-0">
+              An IT consultant reviews your inquiry, checks alignment with your goals, and proposes a short 20-minute discovery call if helpful.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <div class="small">&copy; 2026 FutureTech Solutions. All rights reserved.</div>
+      <div class="d-flex gap-4 small">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
