@@ -3,47 +3,268 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>List of Labs</title>
+    <title>Web Development Lab Directory</title>
+    <style>
+        :root {
+            --bg-page: #f1f5f9;
+            --bg-card: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --border-subtle: #e2e8f0;
+            --accent-blue: #0284c7;
+            --accent-indigo: #4f46e5;
+            --accent-teal: #0d9488;
+            --accent-amber: #d97706;
+            --accent-purple: #7c3aed;
+            --accent-emerald: #059669;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Top Banner Section */
+        .hero-header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #0369a1 100%);
+            color: #ffffff;
+            padding: 3.5rem 1.5rem;
+            text-align: center;
+        }
+
+        .hero-header h1 {
+            font-size: 2.1rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero-header p {
+            color: #cbd5e1;
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1rem;
+        }
+
+        /* Main Container & Grid */
+        .container {
+            max-width: 1050px;
+            margin: -2rem auto 3rem;
+            padding: 0 1.25rem;
+        }
+
+        .lab-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        /* Lab Section Cards */
+        .lab-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .lab-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+        }
+
+        /* Colored Section Headers */
+        .card-header {
+            padding: 1rem 1.25rem;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .card-header h2 {
+            font-size: 1.15rem;
+            font-weight: 600;
+        }
+
+        .badge {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.2rem 0.6rem;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .bg-blue    { background-color: var(--accent-blue); }
+        .bg-indigo  { background-color: var(--accent-indigo); }
+        .bg-teal    { background-color: var(--accent-teal); }
+        .bg-amber   { background-color: var(--accent-amber); }
+        .bg-purple  { background-color: var(--accent-purple); }
+        .bg-emerald { background-color: var(--accent-emerald); }
+
+        /* Exercise Links List */
+        .card-body {
+            padding: 1.15rem 1.25rem;
+        }
+
+        .exercise-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .exercise-list a {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.65rem 0.9rem;
+            background-color: #f8fafc;
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+        }
+
+        .exercise-list a:hover {
+            background-color: #e0f2fe;
+            border-color: var(--accent-blue);
+            color: #0369a1;
+        }
+
+        .exercise-list a::after {
+            content: "→";
+            font-weight: 700;
+            color: var(--text-muted);
+        }
+
+        .exercise-list a:hover::after {
+            color: #0369a1;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+    </style>
 </head>
 <body>
-    <h1>List of Labs</h1>
 
-    <h2>Lab 1</h2>
-    <ol>
-        <li><a href="LAB 1/LAB LESSON/LAB1 EXERS/lab1.html">Lab 1</a></li>
-        <li><a href="LAB 1/LAB LESSON/LAB1 EXERS/lab1_ExerA.html">Lab 1 Exercise A</a></li>
-        <li><a href="LAB 1/LAB1_ExeB(1),(2)/lab1_ExerB.html">Lab 1 ExerB</a></li>
-        <li><a href="LAB 1/LAB1_ExeB(1),(2)/lab1_ExerB(2).html">Lab 1 ExerB(2)</a></li>
-    </ol>
+    <header class="hero-header">
+        <h1>Web Programming Lab Portfolio</h1>
+        <p>Completed HTML, CSS, and Bootstrap lab exercises hosted on GitHub Pages.</p>
+    </header>
 
-    <h2>Lab 2</h2>
-    <ol>
-        <li><a href="LAB2/lab2.html">Lab 2</a></li>
-        <li><a href="LAB2/Lab2_ExerB.html">Lab 2 ExerB</a></li>
-    </ol>
+    <main class="container">
+        <div class="lab-grid">
 
-    <h2>Lab 3</h2>
-    <ol>
-        <li><a href="LAB 3/lab3.html">Lab 3</a></li>
-    </ol>
+            <!-- Lab 1 -->
+            <section class="lab-card">
+                <div class="card-header bg-blue">
+                    <h2>Lab 1</h2>
+                    <span class="badge">HTML Basics</span>
+                </div>
+                <div class="card-body">
+                    <ul class="exercise-list">
+                        <li><a href="LAB 1/LAB LESSON/LAB1 EXERS/lab1.html">Lab 1</a></li>
+                        <li><a href="LAB 1/LAB LESSON/LAB1 EXERS/lab1_ExerA.html">Lab 1 Exercise A</a></li>
+                        <li><a href="LAB 1/LAB1_ExeB(1),(2)/lab1_ExerB.html">Lab 1 ExerB</a></li>
+                        <li><a href="LAB 1/LAB1_ExeB(1),(2)/lab1_ExerB(2).html">Lab 1 ExerB(2)</a></li>
+                    </ul>
+                </div>
+            </section>
 
-    <h2>Lab 4</h2>
-    <ol>
-        <li><a href="LAB4/LAB4/lab4_ExerA.html">Lab 4 ExerA</a></li>
-        <li><a href="LAB4/LAB4_EXEB/lab4_ExerB.html">Lab 4 ExerB</a></li>
-    </ol>
+            <!-- Lab 2 -->
+            <section class="lab-card">
+                <div class="card-header bg-indigo">
+                    <h2>Lab 2</h2>
+                    <span class="badge">HTML Structure</span>
+                </div>
+                <div class="card-body">
+                    <ul class="exercise-list">
+                        <li><a href="LAB2/lab2.html">Lab 2</a></li>
+                        <li><a href="LAB2/Lab2_ExerB.html">Lab 2 ExerB</a></li>
+                    </ul>
+                </div>
+            </section>
 
-    <h2>Lab 5</h2>
-    <ol>
-        <li><a href="LAB 5/UMT/umt.html">Lab 5 — UMT</a></li>
-    </ol>
+            <!-- Lab 3 -->
+            <section class="lab-card">
+                <div class="card-header bg-teal">
+                    <h2>Lab 3</h2>
+                    <span class="badge">Forms &amp; Tables</span>
+                </div>
+                <div class="card-body">
+                    <ul class="exercise-list">
+                        <li><a href="LAB 3/lab3.html">Lab 3</a></li>
+                    </ul>
+                </div>
+            </section>
 
-    <h2>Lab 8 — FutureTech Solutions</h2>
-    <ol>
-        <li><a href="LAB 8/Lab 8 EXE/index.html">Home</a></li>
-        <li><a href="LAB 8/Lab 8 EXE/about.html">About</a></li>
-        <li><a href="LAB 8/Lab 8 EXE/service.html">Service</a></li>
-        <li><a href="LAB 8/Lab 8 EXE/contact.html">Contact</a></li>
-    </ol>
+            <!-- Lab 4 -->
+            <section class="lab-card">
+                <div class="card-header bg-amber">
+                    <h2>Lab 4</h2>
+                    <span class="badge">CSS Styling</span>
+                </div>
+                <div class="card-body">
+                    <ul class="exercise-list">
+                        <li><a href="LAB4/LAB4/lab4_ExerA.html">Lab 4 ExerA</a></li>
+                        <li><a href="LAB4/LAB4_EXEB/lab4_ExerB.html">Lab 4 ExerB</a></li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Lab 5 -->
+            <section class="lab-card">
+                <div class="card-header bg-purple">
+                    <h2>Lab 5</h2>
+                    <span class="badge">Page Layout</span>
+                </div>
+                <div class="card-body">
+                    <ul class="exercise-list">
+                        <li><a href="LAB 5/UMT/umt.html">Lab 5 — UMT</a></li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Lab 8 -->
+            <section class="lab-card">
+                <div class="card-header bg-emerald">
+                    <h2>Lab 8 — FutureTech</h2>
+                    <span class="badge">Bootstrap 5</span>
+                </div>
+                <div class="card-body">
+                    <ul class="exercise-list">
+                        <li><a href="LAB 8/Lab 8 EXE/index.html">Home Page</a></li>
+                        <li><a href="LAB 8/Lab 8 EXE/about.html">About Page</a></li>
+                        <li><a href="LAB 8/Lab 8 EXE/service.html">Services Page</a></li>
+                        <li><a href="LAB 8/Lab 8 EXE/contact.html">Contact Page</a></li>
+                    </ul>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Web Development Lab Exercises
+    </footer>
+
 </body>
 </html>
