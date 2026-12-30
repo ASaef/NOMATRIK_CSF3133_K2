@@ -1,0 +1,281 @@
+/* Smooth scrolling and base reset */
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f5f7;
+  color: #1f2937;
+}
+
+/* Fixed vertical side navigation */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 190px;
+  height: 100vh;
+  background-color: #111827;
+  padding-top: 24px;
+  z-index: 100;
+}
+
+.sidenav a {
+  display: block;
+  color: #f9fafb;
+  text-decoration: none;
+  padding: 14px 20px;
+  font-weight: bold;
+  transition: background-color 0.2s ease, padding-left 0.2s ease;
+}
+
+.sidenav a:hover {
+  background-color: #2563eb;
+  padding-left: 26px;
+}
+
+/* Offset content away from fixed sidebar */
+.page-content {
+  margin-left: 190px;
+}
+
+/* Banner with semi-transparent centered overlay */
+.banner {
+  position: relative;
+}
+
+.banner img {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(17, 24, 39, 0.65);
+  color: #ffffff;
+  padding: 20px 30px;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 85%;
+}
+
+.banner-overlay h1 {
+  margin: 0 0 6px;
+  font-size: 2rem;
+}
+
+.banner-overlay p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* Main section cards */
+main {
+  max-width: 920px;
+  margin: 24px auto;
+  padding: 0 20px 36px;
+}
+
+.section-card {
+  background-color: #ffffff;
+  padding: 22px;
+  border-radius: 8px;
+  margin-bottom: 22px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* Coach profile card */
+.profile-card {
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 24px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background-color: #f9fafb;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #2563eb;
+  margin-bottom: 12px;
+}
+
+.profile-role {
+  color: #2563eb;
+  font-weight: bold;
+  margin: 4px 0 10px;
+}
+
+.profile-bio {
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin-bottom: 14px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.social-links a {
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+/* Form completion progress bar */
+.progress-wrapper {
+  margin-bottom: 16px;
+}
+
+.progress-container {
+  width: 100%;
+  height: 24px;
+  background-color: #e5e7eb;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  width: 0%;
+  height: 100%;
+  background-color: #16a34a;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 0.9rem;
+  line-height: 24px;
+  text-align: center;
+  transition: width 0.25s ease;
+}
+
+#formProgressText {
+  margin: 8px 0 0;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+/* Sign-up form over background image */
+.form-bg {
+  background: linear-gradient(rgba(17, 24, 39, 0.55), rgba(17, 24, 39, 0.55)),
+    url("join-bg.jpg") center / cover no-repeat;
+  padding: 28px;
+  border-radius: 8px;
+}
+
+.signup-form {
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: rgba(255, 255, 255, 0.94);
+  padding: 22px;
+  border-radius: 8px;
+}
+
+.field-group {
+  margin-bottom: 14px;
+}
+
+.field-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.field-group input,
+.field-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  background-color: #ffffff;
+}
+
+/* Buttons */
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+.submit-btn {
+  width: 100%;
+}
+
+.notice,
+.form-status {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* Responsive layout for screens narrower than 768px */
+@media (max-width: 768px) {
+  .sidenav {
+    position: static;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 0;
+  }
+
+  .sidenav a {
+    padding: 12px 10px;
+    text-align: center;
+    flex: 1;
+  }
+
+  .sidenav a:hover {
+    padding-left: 10px;
+  }
+
+  .page-content {
+    margin-left: 0;
+  }
+
+  .banner img {
+    height: 230px;
+  }
+
+  .banner-overlay h1 {
+    font-size: 1.45rem;
+  }
+
+  .form-bg {
+    padding: 14px;
+  }
+
+  .signup-form {
+    padding: 16px;
+  }
+}

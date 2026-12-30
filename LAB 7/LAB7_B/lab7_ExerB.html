@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Metadata and external stylesheet -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+  <!-- Fixed vertical side navigation -->
+  <nav class="sidenav" aria-label="KampusFit navigation">
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main content offset so the sidebar never overlaps -->
+  <div class="page-content">
+    <!-- Full-width banner with centered semi-transparent overlay -->
+    <header class="banner" id="about">
+      <img src="gym-banner.jpg" alt="KampusFit training hall">
+      <div class="banner-overlay">
+        <h1>KampusFit Club</h1>
+        <p>Train smarter, move stronger, stay consistent on campus.</p>
+      </div>
+    </header>
+
+    <main>
+      <!-- Club overview section -->
+      <section class="section-card">
+        <h2>About KampusFit</h2>
+        <p>
+          KampusFit is a student-run fitness community welcoming beginners and regular lifters alike.
+          We host strength circuits, mobility sessions, conditioning days, and group challenges throughout the semester.
+        </p>
+      </section>
+
+      <!-- Coach profile card section -->
+      <section class="section-card" id="coach">
+        <h2>Meet the Coach</h2>
+        <div class="profile-card">
+          <img src="coach.jpg" alt="Coach Amirul Hakim" class="profile-avatar">
+          <h3>Coach Amirul Hakim</h3>
+          <p class="profile-role">Head Strength &amp; Conditioning Coach</p>
+          <p class="profile-bio">
+            Certified campus trainer specializing in safe form progression, athletic endurance, and sustainable workout habits.
+          </p>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+          <button type="button" class="contact-btn" onclick="contactCoach()">Contact</button>
+          <p id="contactNotice" class="notice"></p>
+        </div>
+      </section>
+
+      <!-- Sign-up form placed over a background image -->
+      <section class="section-card" id="join">
+        <h2>Join KampusFit</h2>
+
+        <!-- Progress bar tracking completion at 25% per filled field -->
+        <div class="progress-wrapper">
+          <div class="progress-container" aria-label="Form completion progress">
+            <div class="progress-bar" id="formProgressBar">0%</div>
+          </div>
+          <p id="formProgressText">0% completed</p>
+        </div>
+
+        <div class="form-bg">
+          <form class="signup-form" id="membershipForm" onsubmit="return submitMembership()">
+            <div class="field-group">
+              <label for="memberName">Name</label>
+              <input type="text" id="memberName" name="memberName" required>
+            </div>
+
+            <div class="field-group">
+              <label for="memberEmail">E-mail</label>
+              <input type="email" id="memberEmail" name="memberEmail" required>
+            </div>
+
+            <div class="field-group">
+              <label for="memberPhone">Phone Number</label>
+              <input type="tel" id="memberPhone" name="memberPhone" required>
+            </div>
+
+            <div class="field-group">
+              <label for="activity">Preferred Activity</label>
+              <select id="activity" name="activity" required>
+                <option value="">-- Select an activity --</option>
+                <option value="Strength Training">Strength Training</option>
+                <option value="HIIT & Conditioning">HIIT &amp; Conditioning</option>
+                <option value="Mobility & Core">Mobility &amp; Core</option>
+                <option value="Volleyball Fitness">Volleyball Fitness</option>
+              </select>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Membership</button>
+            <p id="formStatus" class="form-status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- External JavaScript file -->
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
