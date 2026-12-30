@@ -16,10 +16,14 @@
             --accent-teal: #0d9488;
             --accent-amber: #d97706;
             --accent-purple: #7c3aed;
+            --accent-rose: #e11d48;
+            --accent-cyan: #0891b2;
             --accent-emerald: #059669;
         }
 
-        * {
+        *,
+        *::before,
+        *::after {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
@@ -109,6 +113,8 @@
         .bg-teal    { background-color: var(--accent-teal); }
         .bg-amber   { background-color: var(--accent-amber); }
         .bg-purple  { background-color: var(--accent-purple); }
+        .bg-rose    { background-color: var(--accent-rose); }
+        .bg-cyan    { background-color: var(--accent-cyan); }
         .bg-emerald { background-color: var(--accent-emerald); }
 
         /* Exercise Links List */
@@ -167,7 +173,7 @@
 
     <header class="hero-header">
         <h1>Web Programming Lab Portfolio</h1>
-        <p>Completed HTML, CSS, and Bootstrap lab exercises hosted on GitHub Pages.</p>
+        <p>Completed HTML, CSS, JavaScript, and Bootstrap lab exercises hosted on GitHub Pages.</p>
     </header>
 
     <main class="container">
@@ -239,6 +245,34 @@
                 <div class="card-body">
                     <ul class="exercise-list">
                         <li><a href="LAB 5/UMT/umt.html">Lab 5 — UMT</a></li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Lab 6 (Additional) -->
+            <section class="lab-card">
+                <div class="card-header bg-rose">
+                    <h2>Lab 6</h2>
+                    <span class="badge">JS Logic &amp; DOM</span>
+                </div>
+                <div class="card-body">
+                    <ul class="exercise-list">
+                        <li><a href="LAB 6/ProblemA/lab6_ExerA.html">Problem A — Rock, Paper, Scissors</a></li>
+                        <li><a href="LAB 6/ProblemB/grade.html">Problem B — Grade Calculator</a></li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Lab 7 -->
+            <section class="lab-card">
+                <div class="card-header bg-cyan">
+                    <h2>Lab 7</h2>
+                    <span class="badge">Overlays &amp; UI</span>
+                </div>
+                <div class="card-body">
+                    <ul class="exercise-list">
+                        <li><a href="LAB 7/ProblemA/lab7_ExerA.html">Problem A — EcoKampus</a></li>
+                        <li><a href="LAB 7/ProblemB/lab7_ExerB.html">Problem B — KampusFit</a></li>
                     </ul>
                 </div>
             </section>
