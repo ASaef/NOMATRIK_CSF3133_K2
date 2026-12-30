@@ -1,0 +1,148 @@
+/* Base page styling */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #1f2937;
+}
+
+/* Header and footer */
+header {
+  background-color: #144e75;
+  color: #ffffff;
+  padding: 20px 28px;
+}
+
+header h1 {
+  margin: 0 0 6px;
+}
+
+header p {
+  margin: 0;
+  opacity: 0.92;
+}
+
+footer {
+  text-align: center;
+  padding: 18px;
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+
+/* Section cards */
+main {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 6px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Inputs and buttons */
+input[type="text"] {
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  margin: 0 8px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 9px 16px;
+  background-color: #2575b8;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #18568a;
+}
+
+/* Arena layout and fixed-size images */
+.choices {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.arena {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+}
+
+.fighter {
+  text-align: center;
+}
+
+.fighter img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px;
+  background-color: #f8fafc;
+}
+
+.vs {
+  font-weight: bold;
+  font-size: 1.25rem;
+  color: #64748b;
+}
+
+/* Scoreboard and result text */
+#result {
+  font-size: 1.15rem;
+  font-weight: bold;
+  margin: 0 0 8px;
+}
+
+.scoreboard span {
+  font-weight: bold;
+  margin-right: 14px;
+}
+
+/* History table styling */
+#history {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 14px;
+}
+
+#history th,
+#history td {
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  text-align: center;
+}
+
+#history th {
+  background-color: #144e75;
+  color: #ffffff;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+}
+
+#summary {
+  margin-top: 12px;
+  font-weight: bold;
+}
